@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Secrets / credentials -- NEVER commit API keys
+*.key
+*.pem
+secrets/
+.env.*
+!.env.example
+
+# uv
+uv.lock
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Coverage artifacts
+.coverage
+htmlcov/
+coverage.xml
+
+# OS
+.DS_Store
